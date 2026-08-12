@@ -1,5 +1,7 @@
 # Day-Code — AI IDE
 
+<img width="1672" height="941" alt="Day-Code" src="https://github.com/user-attachments/assets/8bd0d70b-fc21-487d-9eb6-8517b940f5d2" />
+
 <p align="center">
   <strong>An AI-powered cloud IDE for modern software development.</strong>
 </p>
