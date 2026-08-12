@@ -1,261 +1,497 @@
-# Polaris - Build a Cursor AI Alternative
+# Day-Code — AI IDE
 
-This is the repository for a comprehensive [YouTube tutorial series](https://youtu.be/Xf9rHPNBMyQ) where we build a **fully-featured cloud IDE** from scratch.
+<p align="center">
+  <strong>An AI-powered cloud IDE for modern software development.</strong>
+</p>
 
-[![Watch the Tutorial](https://img.shields.io/badge/YouTube-Watch%20Tutorial-red?style=for-the-badge&logo=youtube)](https://youtu.be/Xf9rHPNBMyQ)
+<p align="center">
+  Write, understand, edit, and manage code with an intelligent AI development workspace built for the browser.
+</p>
 
-> **Note:** This is **Part 1 of 2** of the tutorial series. The codebase is functional but incomplete - Part 2 will add the AI Agent, WebContainer preview, and GitHub integration.
+---
 
-## What We're Building
+## Overview
 
-Polaris is a browser-based IDE inspired by Cursor AI, featuring:
+**Day-Code** is an AI-powered browser-based IDE designed to bring modern AI-assisted development into a single workspace.
 
-- Real-time collaborative code editing
-- AI-powered code suggestions and quick edit (Cmd+K)
-- Conversation-based AI assistant
-- In-browser code execution with WebContainer
-- GitHub import/export integration
-- Multi-file project management
+It combines a powerful code editor, AI code suggestions, conversational assistance, quick code editing, project management, file management, and real-time application infrastructure.
 
-## Tech Stack
+Day-Code is inspired by modern AI development environments and focuses on making software development faster by allowing developers to work with AI directly inside their coding environment.
 
-| Category      | Technologies                                                |
-| ------------- | ----------------------------------------------------------- |
-| **Frontend**  | Next.js 16, React 19, TypeScript, Tailwind CSS 4            |
-| **Editor**    | CodeMirror 6, Custom Extensions, One Dark Theme             |
-| **Backend**   | Convex (Real-time DB), Inngest (Background Jobs)            |
-| **AI**        | Claude Sonnet 4 (preferred) or Gemini 2.0 Flash (free tier) |
-| **Auth**      | Clerk (with GitHub OAuth)                                   |
-| **Execution** | WebContainer API, xterm.js                                  |
-| **UI**        | shadcn/ui, Radix UI                                         |
+---
 
-## Part 1 Contents (Chapters 1-12)
+## ✨ Features
 
-### Phase 1: Foundation & Sponsor Technologies
+### 🤖 AI-Powered Development
 
-- **Chapter 1:** Project Setup, UI Library & Theme
-- **Chapter 2:** Clerk Authentication & Protected Routes
-- **Chapter 3:** Convex Database & Real-time Setup
-- **Chapter 4:** Inngest - Background Jobs & Non-Blocking UI
-- **Chapter 5:** Firecrawl - Teaching AI with Live Documentation
-- **Chapter 6:** Sentry - Error Tracking & LLM Monitoring
-- **Chapter 7:** Projects Dashboard & Landing Page
+* AI-powered code suggestions
+* Real-time ghost-text completions
+* Natural-language code editing
+* `Cmd + K` quick edit workflow
+* Selection-based AI actions
+* Conversational AI coding assistant
+* Context-aware development assistance
 
-### Phase 2: File System & Editor
+### 💻 Advanced Code Editor
 
-- **Chapter 8:** Project IDE Layout & Resizable Panes
-- **Chapter 9:** File Explorer - Full Implementation
-- **Chapter 10:** Code Editor & State Management
+* CodeMirror 6
+* Syntax highlighting
+* JavaScript
+* TypeScript
+* HTML
+* CSS
+* JSON
+* Markdown
+* Python
+* Line numbers
+* Code folding
+* Bracket matching
+* Indentation guides
+* Multi-cursor editing
+* Minimap
+* Tab-based file navigation
 
-### Phase 3: AI Features (Partial)
+### 📁 Project & File Management
 
-- **Chapter 11:** AI Suggestions & Quick Edit
-- **Chapter 12:** Conversation System
+* Create projects
+* File explorer
+* Folder hierarchy
+* Create files and folders
+* Rename files and folders
+* Delete files and folders
+* File type icons
+* Automatic saving
+* Multi-file editing
+* Project-based workspace
 
-## Part 2 Contents (Chapters 13-16) - Coming Soon
+### 💬 AI Chat
 
-- **Chapter 13:** AI Agent & Tools (AgentKit, file management tools)
-- **Chapter 14:** WebContainer, Terminal & Preview
-- **Chapter 15:** GitHub Import & Export
-- **Chapter 16:** AI Project Creation & Final Polish
+* Conversational AI assistant
+* Persistent conversations
+* Coding-focused assistance
+* Code explanations
+* Debugging assistance
+* Refactoring assistance
+* Natural-language development workflow
 
-## Getting Started
+### ⚡ Real-Time Infrastructure
+
+* Real-time data synchronization
+* Optimistic UI updates
+* Reactive application state
+* Background task processing
+* Event-driven architecture
+
+### 🔐 Authentication
+
+* Secure user authentication
+* Protected application routes
+* User-specific projects
+* GitHub OAuth support
+
+---
+
+## 🏗️ Architecture
+
+Day-Code follows a modular architecture separating the frontend, real-time database, AI layer, authentication, and background processing.
+
+```text
+                         ┌──────────────────────┐
+                         │      Day-Code UI     │
+                         │   Next.js + React     │
+                         └──────────┬───────────┘
+                                    │
+                 ┌──────────────────┼──────────────────┐
+                 │                  │                  │
+                 ▼                  ▼                  ▼
+          ┌────────────┐     ┌────────────┐     ┌─────────────┐
+          │   Clerk    │     │   Convex   │     │  AI Layer   │
+          │    Auth    │     │ Real-time  │     │ Claude /    │
+          │            │     │ Database   │     │ Gemini      │
+          └────────────┘     └─────┬──────┘     └──────┬──────┘
+                                   │                   │
+                                   ▼                   ▼
+                            ┌────────────┐      ┌────────────┐
+                            │  Inngest   │      │ AI Coding  │
+                            │ Background │      │ Features   │
+                            │   Jobs     │      │            │
+                            └────────────┘      └────────────┘
+                                   │
+                                   ▼
+                            ┌────────────┐
+                            │  Projects  │
+                            │  & Files   │
+                            └────────────┘
+```
+
+---
+
+## 🛠️ Tech Stack
+
+| Category        | Technology      |
+| --------------- | --------------- |
+| Framework       | Next.js         |
+| Frontend        | React           |
+| Language        | TypeScript      |
+| Styling         | Tailwind CSS    |
+| Code Editor     | CodeMirror 6    |
+| Database        | Convex          |
+| Background Jobs | Inngest         |
+| AI              | Claude / Gemini |
+| Authentication  | Clerk           |
+| Code Execution  | WebContainer    |
+| Terminal        | xterm.js        |
+| UI              | shadcn/ui       |
+| Components      | Radix UI        |
+
+---
+
+## 📂 Project Structure
+
+```text
+src/
+├── app/
+│   ├── api/
+│   │   ├── messages/
+│   │   ├── suggestion/
+│   │   └── quick-edit/
+│   │
+│   └── projects/
+│
+├── components/
+│   ├── ui/
+│   └── ai-elements/
+│
+├── features/
+│   ├── auth/
+│   ├── conversations/
+│   ├── editor/
+│   │   └── extensions/
+│   ├── preview/
+│   └── projects/
+│
+├── inngest/
+└── lib/
+
+convex/
+├── schema.ts
+├── projects.ts
+├── files.ts
+├── conversations.ts
+└── system.ts
+```
+
+---
+
+## 🚀 Getting Started
 
 ### Prerequisites
 
-- Node.js 20.09+
-- npm or pnpm
-- Accounts needed:
-  - [Clerk](https://cwa.run/clerk) - Authentication
-  - [Convex](https://cwa.run/convex) - Database
-  - [Inngest](https://cwa.run/inngest) - Background jobs
-  - [Anthropic](https://anthropic.com) or [Google AI Studio](https://aistudio.google.com) - AI API (one required)
-  - [Firecrawl](https://cwa.run/firecrawl) - Web scraping (optional)
-  - [Sentry](https://cwa.run/sentry) - Error tracking (optional)
+Make sure you have the following installed:
 
-### Installation
+* Node.js 20+
+* npm or pnpm
 
-1. Clone the repository:
+You will also need:
 
-   ```bash
-   git clone https://github.com/code-with-antonio/polaris.git
-   cd polaris
-   ```
+* Clerk account
+* Convex account
+* Inngest account
+* Anthropic or Google AI API key
 
-2. Install dependencies:
+Optional:
 
-   ```bash
-   npm install
-   ```
+* Firecrawl
+* Sentry
 
-3. Set up environment variables:
+---
 
-   ```bash
-   cp .env.example .env.local
-   ```
-
-4. Configure your `.env.local` with the required keys:
-
-   ```env
-   # Clerk
-   NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
-   CLERK_SECRET_KEY=
-
-   # Convex
-   NEXT_PUBLIC_CONVEX_URL=
-   CONVEX_DEPLOYMENT=
-   POLARIS_CONVEX_INTERNAL_KEY=  # Generate a random string
-
-   # AI Provider (choose one)
-   ANTHROPIC_API_KEY=        # Preferred - Claude Sonnet 4
-   GOOGLE_GENERATIVE_AI_API_KEY=  # Free alternative - Gemini 2.0 Flash
-
-   # Firecrawl (optional)
-   FIRECRAWL_API_KEY=
-
-   # Sentry (optional)
-   SENTRY_DSN=
-   ```
-
-5. Start the Convex development server:
-
-   ```bash
-   npx convex dev
-   ```
-
-6. In a new terminal, start the Next.js development server:
-
-   ```bash
-   npm run dev
-   ```
-
-7. In another terminal, start the Inngest dev server:
-
-   ```bash
-   npx inngest-cli@latest dev
-   ```
-
-8. Open [http://localhost:3000](http://localhost:3000)
-
-## Project Structure
-
-```
-src/
-├── app/                    # Next.js App Router
-│   ├── api/               # API routes
-│   │   ├── messages/      # Conversation API
-│   │   ├── suggestion/    # AI suggestions
-│   │   └── quick-edit/    # Cmd+K editing
-│   └── projects/          # Project pages
-├── components/            # Shared components
-│   ├── ui/               # shadcn/ui components
-│   └── ai-elements/      # AI conversation components
-├── features/
-│   ├── auth/             # Authentication
-│   ├── conversations/    # AI chat system
-│   ├── editor/           # CodeMirror setup
-│   │   └── extensions/   # Custom extensions
-│   ├── preview/          # WebContainer (Part 2)
-│   └── projects/         # Project management
-├── inngest/              # Inngest client
-└── lib/                  # Utilities
-
-convex/
-├── schema.ts             # Database schema
-├── projects.ts           # Project queries/mutations
-├── files.ts              # File operations
-├── conversations.ts      # Conversation operations
-└── system.ts             # Internal API for Inngest
-```
-
-## Features Implemented (Part 1)
-
-### Editor
-
-- Syntax highlighting for JS, TS, CSS, HTML, JSON, Markdown, Python
-- Line numbers and code folding
-- Minimap overview
-- Bracket matching and indentation guides
-- Multi-cursor editing
-
-### AI Features
-
-- Real-time code suggestions with ghost text
-- Quick edit with Cmd+K (select code + natural language instruction)
-- Selection tooltip for quick actions
-- Conversation sidebar with message history
-
-### File Management
-
-- File explorer with folder hierarchy
-- Create, rename, delete files and folders
-- VSCode-style file icons
-- Tab-based file navigation
-- Auto-save with debouncing
-
-### Real-time
-
-- Convex-powered instant updates
-- Optimistic UI updates
-- Background job processing with Inngest
-
-## Current Limitations (Part 1)
-
-These features are planned for Part 2:
-
-- AI agent cannot yet modify files (mock response only)
-- No message cancellation
-- No past conversations dialog
-- No code preview/execution
-- No GitHub integration
-- No AI project generation
-
-## Scripts
+## 1. Clone the Repository
 
 ```bash
-npm run dev       # Start development server
-npm run build     # Build for production
-npm run start     # Start production server
-npm run lint      # Run ESLint
+git clone https://github.com/your-username/day-code.git
+
+cd day-code
 ```
 
-## Tutorial Links
+---
 
-- **YouTube Playlist:** [Coming Soon]
-- **Part 1:** Chapters 1-12
-- **Part 2:** Chapters 13-16
+## 2. Install Dependencies
 
-## Sponsors
+```bash
+npm install
+```
 
-A huge thank you to the sponsors who made this tutorial possible. Consider checking them out - they offer generous free tiers perfect for learning!
+---
 
-### Authentication
+## 3. Configure Environment Variables
 
-**[Clerk](https://cwa.run/clerk)** - Add authentication to your app in minutes, not days.
+Create your environment file:
 
-### Database
+```bash
+cp .env.example .env.local
+```
 
-**[Convex](https://cwa.run/convex)** - The real-time database that makes building collaborative apps a breeze.
+Configure the required variables:
 
-### Background Jobs
+```env
+# Clerk
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
+CLERK_SECRET_KEY=
 
-**[Inngest](https://cwa.run/inngest)** - Reliable background jobs and event-driven workflows.
+# Convex
+NEXT_PUBLIC_CONVEX_URL=
+CONVEX_DEPLOYMENT=
+DAY_CODE_CONVEX_INTERNAL_KEY=
 
-### Web Scraping
+# AI Provider
+ANTHROPIC_API_KEY=
+GOOGLE_GENERATIVE_AI_API_KEY=
 
-**[Firecrawl](https://cwa.run/firecrawl)** - Turn any website into LLM-ready data.
+# Optional
+FIRECRAWL_API_KEY=
+SENTRY_DSN=
+```
 
-### Error Tracking
+You can configure either Anthropic or Google as the AI provider.
 
-**[Sentry](https://cwa.run/sentry)** - See what's broken and fix it fast.
+---
 
-### Code Review
+## 4. Start Convex
 
-**[CodeRabbit](https://cwa.run/coderabbit)** - AI-powered code reviews that catch bugs before your users do.
+```bash
+npx convex dev
+```
 
-## Acknowledgments
+Keep the Convex development server running.
 
-- [Cursor](https://cursor.sh) - Inspiration for the project
-- [Orchids](https://orchids.app) - Inspiration for the project
-- [shadcn/ui](https://ui.shadcn.com) - UI components
-- [CodeMirror](https://codemirror.net) - Code editor
+---
+
+## 5. Start Day-Code
+
+Open another terminal:
+
+```bash
+npm run dev
+```
+
+---
+
+## 6. Start Inngest
+
+Open another terminal:
+
+```bash
+npx inngest-cli@latest dev
+```
+
+---
+
+## 7. Open the Application
+
+Visit:
+
+```text
+http://localhost:3000
+```
+
+Sign in and create your first project.
+
+---
+
+## 🧠 AI Capabilities
+
+Day-Code integrates AI directly into the development workflow.
+
+### AI Code Suggestions
+
+The editor can provide contextual code suggestions while you type.
+
+Suggestions are presented directly inside the editor, allowing developers to continue coding without switching between applications.
+
+### Quick Edit
+
+Select code and use:
+
+```text
+Cmd + K
+```
+
+to provide a natural-language instruction.
+
+Example:
+
+```text
+Convert this function to TypeScript
+```
+
+Another example:
+
+```text
+Add error handling to this API request
+```
+
+The AI generates the requested modification based on the selected code.
+
+### AI Coding Assistant
+
+Developers can communicate with the AI assistant through a conversational interface.
+
+Use it to:
+
+* Explain code
+* Debug errors
+* Refactor code
+* Generate functions
+* Understand unfamiliar files
+* Improve existing implementations
+* Ask development questions
+
+---
+
+## 📁 File System
+
+Day-Code provides a familiar project-based file system.
+
+Supported operations include:
+
+* Create files
+* Create folders
+* Rename files
+* Rename folders
+* Delete files
+* Delete folders
+* Navigate directories
+* Open multiple files
+* Switch between tabs
+* Automatically save changes
+
+---
+
+## ⚡ Real-Time Data
+
+Convex provides the real-time data layer for Day-Code.
+
+This enables:
+
+* Reactive queries
+* Instant updates
+* Optimistic updates
+* Real-time project state
+* Real-time file operations
+
+The application can keep the editor and backend state synchronized without traditional polling.
+
+---
+
+## 🔄 Background Processing
+
+Inngest is used for background and event-driven operations.
+
+This architecture allows Day-Code to handle tasks without blocking the main application interface.
+
+Potential workloads include:
+
+* AI processing
+* Background jobs
+* Long-running operations
+* Event-driven workflows
+
+---
+
+## 🔐 Authentication
+
+Authentication is handled using Clerk.
+
+The authentication layer provides:
+
+* User authentication
+* Protected routes
+* Secure sessions
+* GitHub OAuth
+* User-specific projects
+* Access-controlled application areas
+
+---
+
+## 🔮 Future Development
+
+Day-Code is designed to evolve into a complete AI development environment.
+
+Planned capabilities include:
+
+* AI coding agent
+* Autonomous file modification
+* Integrated terminal
+* Browser-based code execution
+* Live application preview
+* WebContainer integration
+* GitHub import and export
+* AI-powered project generation
+* Advanced agent workflows
+* Improved AI context management
+* Multi-file agent operations
+
+---
+
+## 🎯 Project Vision
+
+The goal of **Day-Code** is to create a complete AI-native development environment where developers can build software without constantly switching between their editor, browser, terminal, documentation, and AI assistant.
+
+The long-term vision is a workspace where AI can understand the project, assist with development, modify files, execute applications, debug issues, and help developers move from an idea to a working product faster.
+
+---
+
+## 📜 Available Scripts
+
+```bash
+# Start development server
+npm run dev
+
+# Build production application
+npm run build
+
+# Start production server
+npm run start
+
+# Run ESLint
+npm run lint
+```
+
+Development services:
+
+```bash
+# Convex
+npx convex dev
+
+# Inngest
+npx inngest-cli@latest dev
+```
+
+---
+
+## 🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome.
+
+To contribute:
+
+```bash
+git checkout -b feature/your-feature
+
+git add .
+
+git commit -m "Add your feature"
+
+git push origin feature/your-feature
+```
+
+Then open a pull request.
+
+---
+
+## 📄 License
+
+This project is intended for educational and development purposes.
+
+Please review the repository license before using the project or its source code in production.
